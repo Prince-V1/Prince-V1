@@ -5,7 +5,7 @@
 
 <!-- 8-BIT TYPING CONSOLE -->
 <a href="https://github.com/Prince-V1">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2400&pause=1000&color=55FF55&center=true&vCenter=true&width=550&lines=%3E+Prince-V1+%7C+Full-Stack+%26+AI%2FML;%3E+Building+Modern+Software+Systems;%3E+Deploying+Apps+Live+on+Vercel;%3E+C%2B%2B+%7C+Next.js+%7C+TypeScript+%7C+Python" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2400&pause=1000&color=55FF55&center=true&vCenter=true&width=550&lines=%3E+Prince-V1+%7C+Full-Stack+%26+AI%2FML;%3E+Building+Modern+Software+Systems;%3E+Deploying+Apps+Live+on+Vercel;%3E+C%2B%2B+%7C+Python" alt="Typing SVG" />
 </a>
 
 <br/><br/>
