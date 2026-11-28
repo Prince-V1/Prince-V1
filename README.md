@@ -61,15 +61,6 @@ Computer Science undergraduate with a strong focus on **AI/ML** and **Full-Stack
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
-#### 🚀 Frameworks & Libraries
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
-</p>
 
 #### ☁️ Cloud, Deployment & Tools
 <p align="left">
@@ -85,7 +76,7 @@ Computer Science undergraduate with a strong focus on **AI/ML** and **Full-Stack
 #### 🎯 Overview
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,java,html,css,react,nextjs,nodejs,tailwind,threejs,postgres,github,vercel,blender&theme=dark" alt="Skill Icons" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,github,vercel&theme=dark" alt="Skill Icons" />
   </a>
 </p>
 
