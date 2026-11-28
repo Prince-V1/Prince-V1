@@ -1,26 +1,16 @@
 <div align="center">
 
-<!-- MINECRAFT 2D RETRO HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=181425&height=140&text=PRINCE%20VISHWAKARMA&fontSize=34&fontColor=55FF55&stroke=55AA00&strokeWidth=3" width="100%" alt="Prince-V1 Minecraft Header" />
+<!-- 2D MINECRAFT / RETRO HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=181425&height=120&text=PRINCE%20VISHWAKARMA&fontSize=32&fontColor=55FF55&stroke=55AA00&strokeWidth=2" width="100%" alt="Prince Vishwakarma" />
 
-<!-- MINECRAFT 8-BIT TYPING CONSOLE -->
+<!-- 8-BIT TYPING CONSOLE -->
 <a href="https://github.com/Prince-V1">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2400&pause=1000&color=55FF55&center=true&vCenter=true&width=550&lines=%3E+Prince-V1+has+spawned+into+the+world!;%3E+B.Tech+CSE+Student+%40+SRGI+Jhansi;%3E+Mining+Algorithms+%26+Crafting+Full-Stack+Apps;%3E+Teleporting+to+Vercel+Deployments...;%3E+Equipped%3A+C%2B%2B+%7C+Next.js+%7C+TypeScript" alt="Minecraft Terminal Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2400&pause=1000&color=55FF55&center=true&vCenter=true&width=550&lines=%3E+Prince-V1+%7C+Full-Stack+%26+AI%2FML;%3E+Building+Modern+Software+Systems;%3E+Deploying+Apps+Live+on+Vercel;%3E+C%2B%2B+%7C+Next.js+%7C+TypeScript+%7C+Python" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<!-- PLAYER HUD: HEARTS, HUNGER & XP -->
-```
-❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️        🍗 🍗 🍗 🍗 🍗 🍗 🍗 🍗 🍗 🍗
-```
-<p>
-  <code>💎 LEVEL 99</code> &nbsp;|&nbsp;
-  <code>🟩 EXP [████████████████████] 100%</code> &nbsp;|&nbsp;
-  <code>🛡️ ARMOR: NETHERITE</code>
-</p>
-
-<!-- WAYPOINTS / FAST-TRAVEL PORTALS (LINKEDIN, VERCEL, GITHUB, ETC.) -->
+<!-- CONNECT / SOCIAL WAYPOINTS -->
 <p>
   <a href="https://linkedin.com/in/prince-vishwkarma-8bbb7340a" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -43,47 +33,22 @@
 
 ---
 
-### 🗺️ World Info & Player Stats
+### 💻 About Me
 
-```yaml
-Player Tag       : Prince-V1
-Player Name      : Prince Vishwakarma
-Current Realm    : Earth (Jhansi, Uttar Pradesh, India)
-Spawn Location   : SR Group of Institutions (SRGI Jhansi)
-Degree           : B.Tech in Computer Science & Engineering
-Game Mode        : Hardcore Survival (Developer Edition)
-Active Quests    : Full-Stack Architecture, AI/ML, Scalable Systems
-Current Biome    : Terminal & VS Code
-```
+Computer Science undergraduate with a strong focus on **AI/ML** and **Full-Stack Software Development**. Passionate about architecting scalable systems, building clean user-focused web applications, and writing high-performance code.
 
 ---
 
-### 🎒 2D Hotbar & Inventory
+### 🏆 Key Achievements & Milestones
 
-| Slot 1 ⚔️ | Slot 2 ⛏️ | Slot 3 🧭 | Slot 4 📜 | Slot 5 ⚡ | Slot 6 🧪 | Slot 7 💎 | Slot 8 🥩 | Slot 9 🧰 |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **C++ & DSA** | **Full-Stack** | **Vercel** | **SRGI CSE** | **AI / ML** | **TypeScript** | **Open Source** | **Coffee** | **Terminal** |
-| *Sharpness V* | *Efficiency V* | *Fast Teleport* | *Knowledge IV* | *Power V* | *Swiftness II* | *Fortune III* | *Full Hunger* | *Unbreaking III* |
+- 🥇 **SIH 2026** — Internal Round Qualifier
+- ⚡ **PROMPTWARS × AI VIBEATHON 2026** — Offline Grand Finale Qualified
 
 ---
 
-### 🧰 The Crafting Table (Recipe Grid)
+### 🛠️ Tech Stack & Languages
 
-```
-+---------------+---------------+---------------+
-|   ☕ Coffee   |   💻 Code     |   🧠 Logic    |   ===>   [ 🚀 Shipped Web App ]
-+---------------+---------------+---------------+
-|  🎨 2D Design |  ⚡ React/Next |  ☁️ Vercel    |   ===>   [ 🌐 Live Production ]
-+---------------+---------------+---------------+
-|  📚 DSA Algo  |  ⛏️ Git Commits|  🛡️ Clean Code|   ===>   [ 🏆 Scalable Systems ]
-+---------------+---------------+---------------+
-```
-
----
-
-### 🗡️ The Armory: Languages & Enchanted Gear
-
-#### ⚡ Primary Languages
+#### ⚡ Languages
 <p align="left">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
@@ -96,7 +61,7 @@ Current Biome    : Terminal & VS Code
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
-#### ⛏️ Frameworks & Libraries
+#### 🚀 Frameworks & Libraries
 <p align="left">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
@@ -106,7 +71,7 @@ Current Biome    : Terminal & VS Code
   <img src="https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
 </p>
 
-#### ☁️ Portals, Cloud & Creative Tools
+#### ☁️ Cloud, Deployment & Tools
 <p align="left">
   <a href="https://vercel.com" target="_blank">
     <img src="https://img.shields.io/badge/Vercel_Deployments-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
@@ -117,7 +82,7 @@ Current Biome    : Terminal & VS Code
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
 </p>
 
-#### 🎮 Pixel Icon Bar
+#### 🎯 Overview
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,java,html,css,react,nextjs,nodejs,tailwind,threejs,postgres,github,vercel,blender&theme=dark" alt="Skill Icons" />
@@ -126,17 +91,7 @@ Current Biome    : Terminal & VS Code
 
 ---
 
-### 🏆 Advancements & Achievements Unlocked
-
-- 🟩 **[Advancement: Taking Inventory]** Initialized developer environment and equipped core CS tools.
-- 💎 **[Advancement: Diamonds!]** Solved complex Data Structures & Algorithms challenges.
-- 🌌 **[Advancement: Into the Nether]** Teleported and deployed web apps live on **Vercel**.
-- 🛠️ **[Advancement: Master Craftsman]** Engineered end-to-end full-stack applications with clean architecture.
-- 📜 **[Advancement: The End?]** Conquering B.Tech CSE at SRGI Jhansi and shipping production software.
-
----
-
-### 📊 Server Statistics (Minecraft Realm Stats)
+### 📊 GitHub Statistics
 
 <div align="center">
 
@@ -158,14 +113,6 @@ Current Biome    : Terminal & VS Code
 
 ---
 
-### 💬 In-Game Chat Box
-
-```text
-<Server> Prince-V1 joined the game.
-<Prince-V1> Let's craft clean code, build fast web apps, and push to production!
-<Server> Prince-V1 has earned achievement [Master of Vercel Deployments] 🚀
-```
-
 <div align="center">
-  <sub>⛏️ Crafted with 2D Minecraft vibes for <a href="https://github.com/Prince-V1">Prince-V1</a></sub>
+  <sub>⚡ Designed with clean retro 2D aesthetic for <a href="https://github.com/Prince-V1">Prince-V1</a></sub>
 </div>
