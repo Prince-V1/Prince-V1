@@ -90,14 +90,6 @@ Computer Science undergraduate with a strong focus on **AI/ML** and **Full-Stack
   <img src="https://streak-stats.demolab.com/?user=Prince-V1&background=181425&ring=55FF55&fire=FFAA00&currStreakNum=55FF55&currStreakLabel=FFAA00&sideNums=55FFFF&sideLabels=AAAAAA&dates=AAAAAA&border=55AA00" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Prince-V1&theme=algolia&no-frame=true&no-bg=true&margin-w=5&row=1" alt="GitHub Trophies" />
-</p>
-
 </div>
 
 ---
-
-<div align="center">
-  <sub>⚡ Designed with clean retro 2D aesthetic for <a href="https://github.com/Prince-V1">Prince-V1</a></sub>
-</div>
